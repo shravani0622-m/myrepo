@@ -770,18 +770,18 @@ public class CustomerAccountSummary {
                        //message.put("showMessage", cf.showMessage(ifr, "", "error", (customerLastName + " : Last Name is Mandatory. Kindly update the CBS")));
                        return RLOS_Constants.ERROR+"@@"+(customerLastName + " : customerLastName is mandatory. Kindly update the CBS");
                     }
-                    /*if (fatherName.length() < 2) {
+                    if (fatherName.length() < 2) {
                         Log.consoleLog(ifr, "#fatherName===>lenghth" + fatherName);
                         //message.put("showMessage", cf.showMessage(ifr, "", "error", (fatherName + " : Father Name is less than 1 character. Kindly update the CBS")));
                         return RLOS_Constants.ERROR+"@@"+(fatherName + " Father Name is less than 1 character. Kindly update the CBS");
-                    }*/
+                    }
                     if (dateOfBirth.equalsIgnoreCase("") || dateOfBirth.equalsIgnoreCase(null)) {
                         Log.consoleLog(ifr, "#dateOfBirth===>lenghth" + dateOfBirth);
                         //message.put("showMessage", cf.showMessage(ifr, "", "error", (dateOfBirth + " : DOB is Mandatory. Kindly update the CBS")));
                         return RLOS_Constants.ERROR+"@@"+(dateOfBirth + "  DOB is Mandatory. Kindly update the CBS");
                     }
 
-                    /*if (permAddress1.length() < 4) {
+                    if (permAddress1.length() < 4) {
                         Log.consoleLog(ifr, "#permAddress1===>lenghth" + permAddress1);
                         //message.put("showMessage", cf.showMessage(ifr, "", "error", (permAddress1 + " : Permanent address line 1 is less than 3 character. Kindly update the CBS")));
                         return RLOS_Constants.ERROR+"@@"+(permAddress1 + "  Permanent address line 1 is less than 3 character. Kindly update the CBS");
@@ -823,7 +823,7 @@ public class CustomerAccountSummary {
                         Log.consoleLog(ifr, "#permenanetState===>" + permenanetState);
                        // message.put("showMessage", cf.showMessage(ifr, "", "error", (permenanetState + ": State contains invalid special characters. Kindly update the CBS")));
                         return RLOS_Constants.ERROR+"@@"+(permenanetState + ": PermenanetState contains invalid special characters. Kindly update the CBS");
-                    }*/
+                    }
 					
 					}
 					Log.consoleLog(ifr, "testing:::");
