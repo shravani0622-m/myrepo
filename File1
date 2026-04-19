@@ -1,5 +1,7 @@
 class GFG {
 
+string 
+
     static String addBinary(String x, String y) {
 
         int num1 = Integer.parseInt(x, 2);
@@ -9,8 +11,9 @@ class GFG {
         return Integer.toBinaryString(sum);
     }
     public static void main(String[] args) {
-        String x = "011011";
-        String y = "1010111";
-        System.out.println(addBinary(x, y));
+       int x = 5;
+       int y = 6;
+       int sum = x + y;
+     System.out.println(sum);
     }
 }
